@@ -30,7 +30,7 @@
   "dependencies": {
     "clean-css": "^5.1.5",
     "estraverse": "^5.2.0",
-    "html-minifier": "^3.5.8",
+    "html-minifier": "^5.0.1",
     "nightly-esprima": "^2021.7.10"
   },
   "devDependencies": {}
